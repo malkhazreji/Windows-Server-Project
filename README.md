@@ -40,7 +40,7 @@ Static IP + DNS is set on the adapter *after* Windows is installed, not in the H
 
 Once networking was in place, the server was renamed and joined to `assign1.local` via **Server Manager → Local Server → Workgroup → Change**.
 
-**Verification (screen capture requirements):**
+**Verification steps performed::**
 - `ipconfig /all` — confirmed IPv4, IPv6, gateway, and DNS
 - `hostname` — confirmed the server name matches `S-MEMBER01`
 - Server Manager → Local Server — confirmed domain membership + OS version
@@ -150,7 +150,7 @@ Deployed a second VM (`C-CORE01`) running **Server 2022 Datacenter — Server Co
   Restart-Computer
   ```
 
-**Verification (screen capture requirements):**
+**Verification steps performed::**
 - `ipconfig /all` — IPv4, IPv6, gateway, DNS
 - `hostname` + `Test-Path "$env:windir\explorer.exe"` → returns `False`, proving no Explorer/GUI shell is present (the defining trait of Server Core vs. Desktop Experience)
 - `systeminfo` — confirmed hostname, OS version, and domain membership (`assign1.local`)
